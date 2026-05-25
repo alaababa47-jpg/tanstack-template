@@ -1,0 +1,3 @@
+-keep class com.wireguard.** { *; }
+-keep class com.personalvpn.** { *; }
+-dontwarn com.wireguard.**
